@@ -12,7 +12,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { ThemeToggle } from "./ThemeToggle"; // Dr. X's Addition: Import the new component
+import { ThemeToggle } from "./ThemeToggle";
+import "../../public/favicon.ico"
 
 export const Navbar = () => {
   const { user, logout } = useUser();
@@ -36,15 +37,15 @@ export const Navbar = () => {
         <SidebarTrigger className="lg:hidden" />
 
         <div className="flex items-center gap-2">
-          <div className="flex h-auto w-10 items-center justify-center rounded-lg bg-primary">
-            <span className="text-lg font-bold text-primary-foreground">
-              NT
-            </span>
+          <div className="flex h-auto w-10 items-center justify-center rounded-lg">
+            <img
+              src="/favicon.ico"
+              alt="App Logo"
+              className="h-8 w-8 object-contain"
+            />
           </div>
           <div className="hidden md:block">
-            <h1 className="text-xl font-bold text-foreground">
-              Network Ticketing
-            </h1>
+            <h1 className="text-xl font-bold text-foreground">SupportGrid</h1>
           </div>
         </div>
 
