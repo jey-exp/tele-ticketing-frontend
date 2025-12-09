@@ -62,10 +62,7 @@ const NewTicket = () => {
     
 
     try {
-      const summa = await apiClient.get("greeti");
       const response = await apiClient.post('/customer/tickets', payload);
-      console.log(summa);
-      
       setSubmittedTicket(response.data); // Use real data from the server
       setShowSuccessModal(true);
       setFormData({ title: '', category: '', description: '', attachments: [] }); // Reset form
